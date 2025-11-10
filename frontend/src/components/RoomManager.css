@@ -1,0 +1,275 @@
+.room-manager {
+  padding: 1rem;
+  background-color: #1a1a1a;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  color: var(--textPrimary);
+}
+
+.room-manager h2,
+.room-manager h3 {
+  color: var(--primaryColor);
+  margin-bottom: 1rem;
+}
+
+.room-container {
+  padding: 1rem;
+}
+
+.room-card {
+  background-color: #1a1a1a;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 1.5rem;
+  color: var(--textPrimary);
+}
+
+.room-card h2 {
+  color: var(--primaryColor);
+  margin-bottom: 1rem;
+}
+
+.room-info {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  color: var(--textSecondary);
+}
+
+.status-waiting {
+  color: #ffd633;
+}
+
+.status-playing {
+  color: #4caf50;
+}
+
+.status-finished {
+  color: var(--textSecondary);
+}
+
+.players-list {
+  margin: 1rem 0;
+}
+
+.players-list h3 {
+  color: var(--primaryColor);
+  margin-bottom: 0.5rem;
+}
+
+.player-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  background-color: #2a2a2a;
+  border-radius: 8px;
+  gap: 1rem;
+}
+
+.host-badge {
+  background-color: var(--primaryColor);
+  color: var(--bgColor);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.ready-badge {
+  background-color: #4caf50;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.not-ready-badge {
+  background-color: #f55;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.score-badge {
+  background-color: #666;
+  color: white;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.room-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.ready-button,
+.start-button,
+.leave-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: "Roboto Mono", monospace;
+  font-weight: 600;
+  transition: transform 0.1s;
+}
+
+.ready-button {
+  background-color: #4caf50;
+  color: white;
+}
+
+.start-button {
+  background-color: var(--primaryColor);
+  color: var(--bgColor);
+}
+
+.leave-button {
+  background-color: #f55;
+  color: white;
+}
+
+.ready-button:hover:not(:disabled),
+.start-button:hover:not(:disabled),
+.leave-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.ready-button:disabled,
+.start-button:disabled,
+.leave-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.join-room-form,
+.create-room-form {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background-color: #2a2a2a;
+  border-radius: 8px;
+}
+
+.join-room-form input,
+.create-room-form input {
+  padding: 0.5rem;
+  margin: 0.5rem 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  background-color: #1a1a1a;
+  color: var(--textPrimary);
+  font-family: "Roboto Mono", monospace;
+  width: 100%;
+  max-width: 200px;
+}
+
+.join-room-form button,
+.create-room-form button {
+  margin-left: 0.5rem;
+  padding: 0.5rem 1rem;
+}
+
+.create-room-button {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primaryColor);
+  color: var(--bgColor);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: "Roboto Mono", monospace;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  transition: transform 0.1s;
+}
+
+.create-room-button:hover {
+  transform: translateY(-1px);
+}
+
+.available-rooms {
+  margin-top: 1rem;
+}
+
+.rooms-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.room-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background-color: #2a2a2a;
+  border-radius: 8px;
+}
+
+.room-item strong {
+  color: var(--primaryColor);
+}
+
+.room-meta {
+  margin-left: 1rem;
+  color: var(--textSecondary);
+  font-size: 0.9rem;
+}
+
+.room-item button {
+  padding: 0.5rem 1rem;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: "Roboto Mono", monospace;
+}
+
+.room-item button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.error-message {
+  padding: 0.75rem;
+  background-color: rgba(255, 85, 85, 0.2);
+  border: 1px solid #f55;
+  border-radius: 8px;
+  color: #f55;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  color: var(--textSecondary);
+  font-size: 0.9rem;
+}
+
+.form-group input {
+  padding: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  background-color: #1a1a1a;
+  color: var(--textPrimary);
+  font-family: "Roboto Mono", monospace;
+}
+
